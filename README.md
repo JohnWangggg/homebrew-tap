@@ -1,7 +1,7 @@
 # homebrew-tap
 
-Homebrew tap for [memory-collider](https://github.com/JohnWangggg/memory-collider).
+Homebrew tap for [Assay](https://github.com/JohnWangggg/assay).
 
 ```sh
-brew install johnwangggg/tap/memory-collider
+brew install --cask johnwangggg/tap/assay
 ```
